@@ -1,0 +1,11 @@
+# Ignore videos and large assets
+assets/videos/
+*.mp4
+
+# Ignore system / editor files
+.vscode/
+*.log
+
+# Ignore environment or private configs
+.env
+vendor/
